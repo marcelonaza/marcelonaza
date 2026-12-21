@@ -1,9 +1,9 @@
 ## Hi Folks, Marcelo Naza Here! 👋
 
-**Senior Database & Cloud Engineer | Data & AI Architecture | Lakehouse Engineering**
+**AI-Native Data Engineering | Databricks & Lakehouse Architecture | Senior Database & Cloud Engineer**
 
-- 🔭 I’m currently working on database and cloud architecture, with a focus on data platform modernization.
-- 💡 I’m deepening my expertise in Azure Databricks, advanced SQL, PySpark, Delta Lake and AI Data Engineering.
+- 🔭 I’m building AI-native data engineering capabilities, drawing on my experience in enterprise database and cloud architecture.
+- 💡 My specialization path: Databricks, Azure, Apache Spark, Delta Lake, AI agents and intelligent data platforms.
 - 👯 I’m looking to collaborate on legacy data warehouse migrations, Lakehouse architecture and real-time data engineering.
 - 💬 Ask me about Oracle, Exadata, GoldenGate, OCI, database architecture and DataOps.
 - ⚡ Fun fact: I'm crazy about popcorn 😁
@@ -12,7 +12,7 @@
 &nbsp;&nbsp;&nbsp;
 
 
-<p align="center">I ❤️ solving complex challenges with data. <br><br> I combine enterprise database and cloud engineering experience with hands-on Lakehouse development, focusing on Oracle and SQL Server data warehouse modernization, reliable data pipelines and AI-ready data platforms.</p>&nbsp;
+<p align="center">I ❤️ solving complex challenges with data and AI. <br><br> My focus is AI-native data engineering and Databricks Lakehouse architecture: modernizing legacy data warehouses, building reliable data pipelines and enabling intelligent applications with RAG, AI agents and governed data. I bring a strong foundation in enterprise databases and cloud engineering to this journey.</p>&nbsp;
 
 <div  align="center" style="margin-bottom:100px">
 <img width=55% align="center"  src="https://github-readme-streak-stats.herokuapp.com?user=marcelonaza&theme=radical&mode=weekly" />
@@ -141,7 +141,6 @@ Building reproducible migration projects with Bronze, Silver and Gold layers, in
 <a href="https://www.instagram.com/marcelons.naza" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white">
 </a>
 <a href = "mailto:contato.marcelons.naza@gmail.com"> <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/rafael-ladeia/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"  target="_blank"></a> 
 <a href="https://medium.com/@marcelonsnaza" target="_blank"><img src="https://img.shields.io/badge/-Medium-%23000000?style=for-the-badge&logo=medium&logoColor=white"  target="_blank"></a> 
 </div>&nbsp;&nbsp;
  
